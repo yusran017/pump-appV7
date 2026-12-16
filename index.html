@@ -2678,7 +2678,7 @@ function generatePromptPayPayload(amount){
     encodePromptPayTlv('00', 'A000000677010112'),
     encodePromptPayTlv('01', '010753700088205'),
     encodePromptPayTlv('02', 'BG094353WQ20000939H'),
-    encodePromptPayTlv('03', 'PTTTUNGYANGDAENG(YUSRAN)')
+    encodePromptPayTlv('03', 'PTTTUNGYANGDAENG')
   ].join('');
   const amountValue = amount === null || amount === undefined ? '' : String(amount).trim();
   const amountMatch = amountValue ? /^([+-]?)(\d*)(?:\.(\d*))?$/.exec(amountValue) : null;
